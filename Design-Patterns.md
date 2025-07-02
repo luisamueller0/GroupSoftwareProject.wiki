@@ -1,0 +1,27 @@
+
+# Singleton
+Pattern:  
+![singleton](uploads/d4e0b40428ae6602d0e447bfa42852e7/singleton.png)
+
+Unsere Implementation:   
+![singleton_our](uploads/8e157484c1ebc65e522bfb20d268e7ee/singleton_our.png)
+
+Verwendet in: 'backend/src/database.ts'  
+  
+Zweck: Die "Database" Klasse hat vor allem den Zweck, über Sequelize eine Verbindung zu der tatsächlichen Datenbank herzustellen und die entsprechenden Modelle und FK-Beziehungen zu definieren. Von dieser Verbindung soll es über die ganze Applikation nur eine geben (ansonsten würde ein größerer Overhead entstehen). Um dahingehend also Overhead zu sparen, wird die Datenbank als ein Singleton implementiert.
+
+# Template Method  
+Template Method:  
+![template](uploads/2b8ceda6305bdd895824e493c600df31/template.png)
+
+Unsere Implementation (ohne Parameter/Rückgabetypen)¹:  
+![template_our](uploads/731856fe7ea694168f61c96bd11cf35e/template_our.png)  
+
+Verwendet in: 'backend/src/payment.ts' und entsprechend in allen Klassen des Verzeichnisses 'backend/src/payment-services'  
+  
+Zweck: Für die verschiedenen Payment-Services gibt es grundlegend immer dieselbe Vorgehensweise. Es müssen immer zuerst das Land und die Bezahldaten geprüft werden bevor das eigentliche Bezahlen stattfindet. Dieser Ablauf ist über alle drei Bezahlservices gleich, doch die konkrete Umsetzung der einzelnen Schritte unterscheidet sich maßgeblich (wegen anderen API Schnittstellen, anderen Dateiformaten,...). Damit man allerdings nicht mehrmals die gleichen Methoden schreiben muss und damit man ggf. auch nachträglich zusätzliche Payment-Provider hinzufügen kann, wird hier das Template Method Pattern verwendet.   
+  
+Das funktioniert so, dass man über die abstrakte PaymentController Klasse den Ablauf des Bezahlvorgangs bereits definiert, die einzelnen Schritte allerdings abstrakt lässt. Die konkreten Klassen, die davon erben, müssen sich dann eben darum kümmern, die einzelnen Schritte umzusetzen. Den grundlegenden Ablauf des Bezahlvorgangs verändern die konkreten Klassen allerdings nicht.  
+
+--------------
+¹Anmerkung: Die Funktion synchedApiCall() ist mittlerweile veraltet und taucht im Projekt dementsprechend nicht auf.
