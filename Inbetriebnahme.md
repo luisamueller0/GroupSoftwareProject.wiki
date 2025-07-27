@@ -1,33 +1,97 @@
-Die folgende Seite gibt Auskunft darüber, wie man das Projekt in Betrieb nehmen kann
+# Project Setup Guide
 
-# Aufsetzen der Datenbank
-## Grundlegend
-Um die Verbindung zur Datenbank zu gewährleisten, muss ein Docker Container gestartet werden. Dabei sollte die beigelegte "docker-compose.yml"-Datei diese Initialisierung im Grunde erledigen (Hervorzuheben ist evtl. noch, dass wir anstelle des Standardports, port 50000 verwenden). Zur Ergänzung sind hier allerdings noch Informationen zum Container aufgezeigt:
-* Verwendeter Port: 50000:5432
-* Verwendetes Image: postgres:15.2-alpine
-* Postgres Username: 'admin'
-* Postgres Passwort: 'CHOOSE_A_PASSWORD'
+This page provides information on how to get the project up and running.
 
-## Ohne Testdaten (Standard)
-Durch das Ausführen der docker-compose.yml Datei in ihrem Originalzustand wird nur die beigelegte 'init.sql' Datei ausgeführt, welche die Tabellen der Datenbank initialisieren und füllen sollte. Bis auf die gegebenen Daten der Insel Mainau (Events und Attraktionen), ist die Datenbank zunächst leer. Das ist die Standardsituation des Projektes (und auch die empfohlene)
+---
 
-## Mit Testdaten laufen lassen 
-Im "scripts" Ordner des database/ Verzeichnisses ist zusätzlich zu der "init.sql" noch eine "data.sql" Datei enthalten. Diese enthält Skripte, welche zur Bequemlichkeit noch zustätzliche Testdaten in die Datenbank füllen. Dabei handelt es sich um: 
-* Den User "ben@schneider.de" mit Passwort '12345678'
-* Zwei Tickets zu vergangenen (sprich bewertbaren) Events für den user 'ben@schneider'
-* 6 weitere User (Passwort immer: '12345678')
-* Zahlreiche Tickets/Bestellungen für diese User
-* 6 Bewertungen für das Event 'Orchideen-Dinner 2023' 
-* Zahlreiche Hilfreich/Nicht-Hilfreich Ratings zu den Bewertungen 
-  
-Um diese data.sql auch tatsächlich auszuführen, muss die 'docker-compose.yml' Datei folgendermaßen angepasst werden: 
-Die Zeile `#- ./scripts/data.sql:/docker-entrypoint-initdb.d/2data.sql` sollte einkommentiert werden. Setzt man danach die Datenbank neu auf (zuerst docker-compose down, danach docker-compose up), sollten die zusätzlichen Testdaten ebenfalls in der Applikation enthalten sein.  
-  
-Eine Anmerkung zu den Testdaten: Das Starten des Programms mit Testdaten repräsentiert nicht die tatsächlich Anwendung, denn die IDs verschiedener Objekte sind hartcodiert und nicht durch "DEFAULT" erzeugt. Das führt unter Umständen zu Problemen, wenn man beispielsweise mehr als 1000 User und mehr als 10000 Bestellungen erzeugt. So tauchen dort ggf. Probleme auf, die es in der eigentlichen Applikation nicht gibt. Daher sind die Testdaten lediglich dazu gedacht, einige Features bequemer testen zu können. Die Applikation ist allerdings so entworfen, dass sie anfangs mit einer leeren Datenbank aufgesetzt wird. 
+## Setting Up the Database
 
-# Ausführen des Projektes
-Um das Projekt zu starten, müssen backend und frontend nacheinander über "npm start" gestartet werden. GGf. sollte vorher auch "npm install" auf beiden Verzeichnissen ausgeführt werden, um die verwendeten Libraries zu beziehen.  
-Tests im backend sind über npm test auszuführen.  
- 
+### Basics
 
-Gemäß Absprache ist die Applikation darauf ausgelegt, auf einem Chrome Browser in der mobilen Ansicht ausgeführt zu werden. Bei der Benutzung wird das Modell "iPhone XR" empfohlen. 
+To establish a connection to the database, a Docker container must be started. The provided `docker-compose.yml` file should handle the initialization process.  
+**Note**: Instead of the default port, we are using port `50000`.
+
+Additional container configuration details:
+
+- **Port mapping**: `50000:5432`
+- **Image used**: `postgres:15.2-alpine`
+- **Postgres username**: `admin`
+- **Postgres password**: `CHOOSE_A_PASSWORD`
+
+---
+
+### Running Without Test Data (Default)
+
+By running the `docker-compose.yml` file in its original state, only the included `init.sql` script will be executed.  
+This script initializes the database tables and fills them with minimal data.
+
+Apart from the provided Mainau Island data (events and attractions), the database will initially be empty.  
+This is the default and **recommended** setup for the project.
+
+---
+
+### Running With Test Data
+
+In the `database/scripts` directory, there's an additional file named `data.sql` alongside `init.sql`.  
+This file contains convenient test data to populate the database. It includes:
+
+- A user: `ben@schneider.de` with password `12345678`
+- Two tickets to past (reviewable) events for `ben@schneider.de`
+- Six additional users (all with password `12345678`)
+- Numerous tickets/orders for these users
+- Six reviews for the event “Orchideen-Dinner 2023”
+- Many helpful/not helpful ratings for those reviews
+
+To enable execution of `data.sql`, you need to edit the `docker-compose.yml` file as follows:
+
+- Uncomment the line:  
+  ```yaml
+  #- ./scripts/data.sql:/docker-entrypoint-initdb.d/2data.sql
+  ```
+
+Then rebuild the database by running:
+
+```bash
+docker-compose down
+docker-compose up
+```
+
+The additional test data should now be available in the application.
+
+**Note on test data**:  
+Starting the application with test data does not represent real-world behavior.  
+IDs of various objects are hardcoded and not generated via `DEFAULT`.  
+This can lead to issues (e.g., if over 1000 users or 10,000 orders are created), which would not occur in the actual application.  
+Test data is only intended for convenient feature testing.  
+The application is designed to start with an **empty** database.
+
+---
+
+## Running the Project
+
+To start the project, run both the backend and frontend using:
+
+```bash
+npm start
+```
+
+Before that, make sure to run:
+
+```bash
+npm install
+```
+
+in both directories to install required libraries.
+
+To run backend tests:
+
+```bash
+npm test
+```
+
+---
+
+## Usage & Display Mode
+
+As agreed, the application is designed to be used in **mobile view** on **Google Chrome**.  
+We recommend using the **"iPhone XR"** device model in Chrome's developer tools.
