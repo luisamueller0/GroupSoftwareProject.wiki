@@ -1,28 +1,32 @@
-Gruppe 9
-# Zwischenpräsentation
-_Hinweis: Bewertet wurden Produkteindruck und Vortrag auf einer Skala von 1-5_
+# Group 9
 
-- Produkteindruck: 5 / 5
-- Vortrag: 5 / 5
+## Interim Presentation
+_Note: Product impression and presentation were rated on a scale from 1–5_
 
-Bemerkungen:
-- Alles super
+- **Product Impression**: 5 / 5  
+- **Presentation**: 5 / 5  
 
-# Feedback Software Engineering Modelle / Refactoring
+**Comments**:
+- Everything was great
 
-_Hinweis: Das Feedback beruht auf den eingereichten Software Engineering Modellen und einem groben Überblick in die Projektstruktur, ist daher nicht umfassend. Bitte geht für das Refactoring nochmal durch euren kompletten Code bzw. Projektstruktur durch._
+---
 
-- Die vorgeschlagene Struktur und Diskussion der derzeitigen Probleme sind **sehr gut**.
-- Das Singleton Pattern für die Datenbank ist OK, beachtet dass es für das Unittesting ausgetauscht werden kann (oder anders "gemocked" wird), bspw. via https://sequelize-mock.readthedocs.io/en/stable/
-- Für bessere Skalierbarkeit könnt ihr euch noch überlegen, ob man die Modelle der Datenbank noch auslagern kann, da es etwas unelegant ist dass die Datenbank Klasse `database.ts` von allen Modellen Bescheid weiß
-- Der Vorschlag zu den Payment Provider ist auch sehr gut. Anstelle von generischen (?) Options solltet ihr euch überlegen, den Constructor jeder Payment Methode entsprechend anzupassen, sodass ihr hier ein Design Pattern verwenden könnt (bzw. es eigentlich nur noch benennen müsst).
-- Teilweise habt ihr etwas zu viele Komponenten; z.B. sind `single-event` und `single-past-event` wirklich so unterschiedlich dass sich die Code duplizierung lohnt?
-- (Für die zukünftige Programmierung) Es ist nicht generell empfehlenswert, Variablen / CSS klassen / usw (`nichtHilfreichGold`) konsistent auf englisch zu halten.
-- Leaflet muss auf verschiedenen Seiten mehrmals instanziiert werden. Ist hier Code Reuse möglich?
+## Feedback on Software Engineering Models / Refactoring
 
+_Note: This feedback is based on the submitted Software Engineering models and a rough overview of the project structure. It is therefore not comprehensive. Please go through your entire codebase and project structure again for proper refactoring._
 
-# Finale Präsentation
-_Hinweis: Bewertet wurden Produkteindruck und Vortrag auf einer Skala von 1-5_
+- The proposed structure and the discussion of current issues are **very good**.
+- The use of the Singleton pattern for the database is fine; however, be aware that it can be problematic for unit testing. Consider replacing or mocking it, e.g., using [sequelize-mock](https://sequelize-mock.readthedocs.io/en/stable/).
+- For better scalability, consider **decoupling** the database models. It's not very elegant that the database class `database.ts` is aware of all models.
+- The proposal regarding the payment providers is also very good. Instead of generic options, you should consider adapting the constructor for each payment method and applying a design pattern (which you likely already use, but just need to name explicitly).
+- In some cases, you may have **too many components**. For example, are `single-event` and `single-past-event` really so different that the code duplication is justified?
+- (For future development) It's generally recommended to keep **variables, CSS classes, etc.** (like `nichtHilfreichGold`) consistently in **English**.
+- Leaflet needs to be instantiated multiple times across different pages. Can the code be **reused** here?
 
-- Produkteindruck: 5 / 5
-- Vortrag: 5 / 5
+---
+
+## Final Presentation
+_Note: Product impression and presentation were rated on a scale from 1–5_
+
+- **Product Impression**: 5 / 5  
+- **Presentation**: 5 / 5  
