@@ -1,5 +1,5 @@
 
-- [Bewertungen](Bewertungen)
+- [Bewertungen](Evaluations by the project supervisors)
 
 # Given Requirements by Supervisors
 - [Requirements] (Requirements)
