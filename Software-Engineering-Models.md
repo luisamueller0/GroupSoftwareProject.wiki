@@ -3,7 +3,7 @@
 ## Backend Class Diagrams
 
 ### "Current State" (Snapshot approx. 23.06.23)
-
+_(Click to enlarge)_  
 [![Click to enlarge](https://github.com/user-attachments/assets/d9a7db17-ed59-4b67-8533-edf1ffd4933f)](https://github.com/user-attachments/assets/d9a7db17-ed59-4b67-8533-edf1ffd4933f)
 
 This diagram models the class structure in the backend, which is mainly responsible for managing data and handling payment processes. The focus here is not on individual attributes/methods (which are taken directly from the current state of the code), but rather on the interaction between the classes:
@@ -32,9 +32,8 @@ To make the changes in the "desired state" diagrams more visible, the current is
 ---
 
 ### "Target State" – Proposal 1
-
 _(Click to enlarge)_  
-<img width="2440" height="1440" alt="Target State Proposal 1" src="https://github.com/user-attachments/assets/661d0317-c27c-4422-908b-0b09639e8c2a" />
+[![Click to enlarge](https://github.com/user-attachments/assets/661d0317-c27c-4422-908b-0b09639e8c2a)](https://github.com/user-attachments/assets/661d0317-c27c-4422-908b-0b09639e8c2a)
 
 The first version of the desired state focuses mainly on the first four issues listed above. The changes are:
 
@@ -51,7 +50,7 @@ The rest of the diagram remains unchanged from the current state.
 ### "Target State" – Proposal 2
 
 _(Click to enlarge)_  
-<img width="2260" height="2010" alt="Target State Proposal 2" src="https://github.com/user-attachments/assets/973454b6-cf51-41ba-b485-f36cde23f58b" />
+[![Click to enlarge](https://github.com/user-attachments/assets/973454b6-cf51-41ba-b485-f36cde23f58b)](https://github.com/user-attachments/assets/973454b6-cf51-41ba-b485-f36cde23f58b)
 
 The second proposal builds on the first and additionally addresses the issue with `PaymentController`.
 
@@ -67,7 +66,8 @@ This results in a cleaner, more flexible structure for managing payment provider
 
 ## Registration
 
-<img width="840" height="970" alt="Registration Sequence" src="https://github.com/user-attachments/assets/1ca92fdf-76da-45a7-bb91-dba1e96a90a3" />
+_(Click to enlarge)_  
+[![Click to enlarge](https://github.com/user-attachments/assets/1ca92fdf-76da-45a7-bb91-dba1e96a90a3)](https://github.com/user-attachments/assets/1ca92fdf-76da-45a7-bb91-dba1e96a90a3)
 
 This diagram illustrates the user registration flow.
 
@@ -90,7 +90,8 @@ The backend checks whether the email already exists:
 
 ## Payment Process
 
-<img width="1270" height="1750" alt="Payment Sequence" src="https://github.com/user-attachments/assets/d7548ddc-8d6e-4140-8731-31e219471f89" />
+_(Click to enlarge)_  
+[![Click to enlarge](https://github.com/user-attachments/assets/d7548ddc-8d6e-4140-8731-31e219471f89)](https://github.com/user-attachments/assets/d7548ddc-8d6e-4140-8731-31e219471f89)
 
 This diagram illustrates the process of buying a ticket, where `PaymentAPI` refers to the interface for the chosen provider (Bachelorcard, HCIPal, SWPSafe).
 
