@@ -1,8 +1,7 @@
 
 # Singleton
 Pattern:  
-![singleton](<img width="630" height="411" alt="image" src="https://github.com/user-attachments/assets/00d69d11-7422-4047-8805-f7084d507da7" />)
-
+<img width="630" height="411" alt="image" src="https://github.com/user-attachments/assets/3e8c8b85-eb7c-4a6e-bf5f-50b8f7e8caa5" />
 Unsere Implementation:   
 ![singleton_our](uploads/8e157484c1ebc65e522bfb20d268e7ee/singleton_our.png)
 
