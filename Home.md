@@ -1,9 +1,8 @@
+- How to set up & run the project: [Project Setup Guide](Project-Setup-Guide)
+
 - Given Requirements by Supervisors: [Requirements](Requirements)
 
 - Evaluation of Project: [Evaluation](Evaluations-by-the-project-supervisors)
-
-- Informationen zur finalen Abgabe
-- [Inbetriebnahme](Inbetriebnahme)
 
 - Abgaben
 - [Software Engineering Modelle](Software-Engineering-Modelle)
