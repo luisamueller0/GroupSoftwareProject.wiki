@@ -1,12 +1,10 @@
-# Given Requirements by Supervisors
-- [Requirements](Requirements)
+- Given Requirements by Supervisors: [Requirements](Requirements)
 
-# Evaluation of Project
-- [Evaluation](Evaluations-by-the-project-supervisors)
+- Evaluation of Project: [Evaluation](Evaluations-by-the-project-supervisors)
 
-# Informationen zur finalen Abgabe
+- Informationen zur finalen Abgabe
 - [Inbetriebnahme](Inbetriebnahme)
 
-# Abgaben
+- Abgaben
 - [Software Engineering Modelle](Software-Engineering-Modelle)
 - [Design Patterns](Design-Patterns)
