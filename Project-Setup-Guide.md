@@ -1,5 +1,3 @@
-# Project Setup Guide
-
 This page provides information on how to get the project up and running.
 
 ---
