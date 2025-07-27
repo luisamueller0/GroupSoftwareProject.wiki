@@ -4,6 +4,4 @@
 
 - Evaluation of Project: [Evaluation](Evaluations-by-the-project-supervisors)
 
-- Abgaben
-- [Software Engineering Modelle](Software-Engineering-Modelle)
-- [Design Patterns](Design-Patterns)
+- Additional Submissions: [Software Engineering Modelle](Software-Engineering-Modelle) & [Design Patterns](Design-Patterns)
