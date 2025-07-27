@@ -1,6 +1,4 @@
-# Group 9
-
-## Interim Presentation
+# Interim Presentation
 _Note: Product impression and presentation were rated on a scale from 1–5_
 
 - **Product Impression**: 5 / 5  
@@ -11,7 +9,7 @@ _Note: Product impression and presentation were rated on a scale from 1–5_
 
 ---
 
-## Feedback on Software Engineering Models / Refactoring
+# Feedback on Software Engineering Models / Refactoring
 
 _Note: This feedback is based on the submitted Software Engineering models and a rough overview of the project structure. It is therefore not comprehensive. Please go through your entire codebase and project structure again for proper refactoring._
 
@@ -25,7 +23,7 @@ _Note: This feedback is based on the submitted Software Engineering models and a
 
 ---
 
-## Final Presentation
+# Final Presentation
 _Note: Product impression and presentation were rated on a scale from 1–5_
 
 - **Product Impression**: 5 / 5  
