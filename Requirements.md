@@ -1,1 +1,1 @@
-# [Provided Guidelines] (Guidelines)
+# [Provided Guidelines] (Provided Guidelines)
