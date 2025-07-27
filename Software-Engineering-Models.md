@@ -4,8 +4,7 @@
 
 ### "Current State" (Snapshot approx. 23.06.23)
 
-_(Click to enlarge)_  
-<img width="2500" height="1270" alt="Current Class Diagram" src="https://github.com/user-attachments/assets/d9a7db17-ed59-4b67-8533-edf1ffd4933f" />
+[![Click to enlarge](https://github.com/user-attachments/assets/d9a7db17-ed59-4b67-8533-edf1ffd4933f)](https://github.com/user-attachments/assets/d9a7db17-ed59-4b67-8533-edf1ffd4933f)
 
 This diagram models the class structure in the backend, which is mainly responsible for managing data and handling payment processes. The focus here is not on individual attributes/methods (which are taken directly from the current state of the code), but rather on the interaction between the classes:
 
