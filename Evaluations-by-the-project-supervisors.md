@@ -1,3 +1,5 @@
+> Note: This feedback was originally written by our project supervisors as part of the official evaluation and has only been translated into English by me. The content is unchanged and fully reflects the original assessment.
+
 # Interim Presentation
 _Note: Product impression and presentation were rated on a scale from 1–5_
 
