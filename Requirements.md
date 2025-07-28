@@ -1,3 +1,5 @@
+> Note: The following guidelines and process descriptions were originally provided by our project supervisors as part of the course documentation. The text has only been translated into English by me and remains unchanged in content.
+
 # Provided Guidelines
 
 - The **database must run in Docker**. The team is free to choose **PostgreSQL, MongoDB**, or any other technology.
