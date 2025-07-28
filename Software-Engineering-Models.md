@@ -63,6 +63,7 @@ This results in a cleaner, more flexible structure for managing payment provider
 ---
 
 # **Sequence Diagrams**
+> These sequence diagrams and their accompanying descriptions were fully developed by me to illustrate key user flows within the application.
 
 ## Registration
 
